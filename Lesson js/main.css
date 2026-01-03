@@ -1,0 +1,170 @@
+/* Full screen background with your image */
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  background: url('./pany.jpg') no-repeat center center fixed;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Container to stack button and form */
+.main-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+/* Glassmorphism Card Style */
+.card {
+  background: rgba(255, 255, 255, 0.15); /* Translucent white */
+  backdrop-filter: blur(15px); /* Blurs the background image */
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 24px;
+  padding: 30px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  margin-top: 20px;
+}
+
+h2 { color: #fff; margin-bottom: 5px; font-size: 22px; }
+p { color: rgba(255, 255, 255, 0.8); font-size: 13px; margin-bottom: 20px; }
+
+/* Input Styling */
+.input-group { margin-bottom: 15px; text-align: left; }
+.input-group label { 
+  display: block; 
+  color: #fff; 
+  font-size: 12px; 
+  margin-bottom: 5px; 
+  margin-left: 5px;
+}
+
+input {
+  width: 100%;
+  padding: 12px;
+  background: rgba(255, 255, 255, 0.9); /* Pure white with slight transparency */
+  border: none;
+  border-radius: 12px;
+  box-sizing: border-box;
+  font-size: 14px;
+}
+
+/* Buttons */
+.btn-primary {
+  background: #007bff;
+  color: white;
+  padding: 12px 30px;
+  border: none;
+  border-radius: 50px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 15px rgba(0, 123, 255, 0.4);
+  transition: 0.3s;
+}
+
+.btn-submit {
+  width: 100%;
+  background: #111;
+  color: white;
+  padding: 12px;
+  border: none;
+  border-radius: 50px;
+  font-weight: bold;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: 0.3s;
+}
+
+.btn-submit:hover { background: #333; }
+
+/* Visibility Classes */
+.hidden { display: none; }
+.show { display: block; animation: zoomIn 0.3s ease; }
+
+@keyframes zoomIn {
+  from { opacity: 0; transform: scale(0.9); }
+  to { opacity: 1; transform: scale(1); }
+}
+/* ... keep your previous CSS for body and card ... */
+
+.password-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.password-wrapper input {
+  padding-right: 40px; /* Make space for the icon */
+}
+
+.eye-icon {
+  position: absolute;
+  right: 10px;
+  cursor: pointer;
+  color: #666;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: color 0.2s;
+}
+
+.eye-icon:hover {
+  color: #007bff;
+}
+
+/* Ensure icons are sized correctly */
+.lucide {
+  width: 18px;
+  height: 18px;
+}
+/* ... Keep your existing body and card styles ... */
+
+.card {
+  position: relative; /* This is important for the X position */
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(15px);
+  -webkit-backdrop-filter: blur(15px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 24px;
+  padding: 30px;
+  width: 300px;
+  text-align: center;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.37);
+  margin-top: 20px;
+}
+
+/* The "X" Button Styling */
+.close-x {
+  position: absolute;
+  top: 15px;
+  right: 15px;
+  background: none;
+  border: none;
+  color: white;
+  cursor: pointer;
+  padding: 5px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: opacity 0.2s, transform 0.2s;
+  opacity: 0.7;
+}
+
+.close-x:hover {
+  opacity: 1;
+  transform: scale(1.1);
+}
+
+.close-x .lucide {
+  width: 20px;
+  height: 20px;
+}
+
+/* ... Keep password-wrapper and input styles ... */

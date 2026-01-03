@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Modern Registration</title>
+    <link rel="stylesheet" href="./main.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+
+    <div class="main-container">
+        <button id="openBtn" class="btn-primary">Create Account</button>
+      
+        <div id="formWrapper" class="hidden">
+          <div class="card">
+            <button id="closeBtn" class="close-x">
+              <i data-lucide="x"></i>
+              <!-- <p>X</p> -->
+            </button>
+
+            <h2>Register</h2>
+            <p>Join our community today.</p>
+            
+            <form id="regForm">
+              <div class="input-group">
+                <label>Full Name</label>
+                <input type="text" placeholder="John Doe" required>
+              </div>
+              <div class="input-group">
+                <label>Email Address</label>
+                <input type="email" placeholder="name@example.com" required>
+              </div>
+              <div class="input-group">
+                <label>Password</label>
+                <div class="password-wrapper">
+                  <input type="password" id="passwordInput" placeholder="••••••••" required>
+                  <div id="togglePassword" class="eye-icon">
+                    <i data-lucide="eye"></i>
+                    <!-- <p>eye</p> -->
+                  </div>
+                </div>
+              </div>
+              <button type="submit" class="btn-submit">Sign Up</button>
+            </form>
+          </div>
+        </div>
+    </div>
+
+    <script src="./main.js"></script>
+</body>
+</html>
